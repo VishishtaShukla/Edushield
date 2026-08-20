@@ -18,7 +18,7 @@ export const Header: React.FC = () => {
           </div>
           <div>
             <div className="flex items-center gap-2">
-              <span className="font-black text-lg text-white tracking-tight">EduShield</span>
+              <span className="font-black text-lg text-white tracking-tight">AttendIQ</span>
             </div>
             <p className="text-[11px] text-slate-400 font-medium hidden sm:block">AI Dropout Risk & Intervention System</p>
           </div>
