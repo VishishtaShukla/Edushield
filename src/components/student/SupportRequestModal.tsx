@@ -11,7 +11,7 @@ export const SupportRequestModal: React.FC<SupportRequestModalProps> = ({ isOpen
   const { activeStudent, showToast } = useApp();
   const [topic, setTopic] = useState('attendance_recovery');
   const [message, setMessage] = useState('');
-  const [preferrvmhvmgvedSlot, setPreferredSlot] = useState('Friday Afternoon');
+  const [preferredSlot, setPreferredSlot] = useState('Friday Afternoon');
 
   if (!isOpen) return null;
 
